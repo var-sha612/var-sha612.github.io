@@ -1,155 +1,262 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <title>Varsha Thirumakil</title>
+  <!-- Page title, search previews, and social sharing details -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta property='og:image' content="preview.png" >
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-  <style>
-  body {
-    font: 20px Montserrat, sans-serif;
-    line-height: 1.8;
-    color: #f5f6f7;
-  }
-  p {font-size: 16px;}
-  .margin {margin-bottom: 45px;}
-  .bg-1 { 
-    background-color: pink; /* Green */
-    color: #ffffff;
-  }
-  .bg-2 { 
-    background-color: #474e5d; /* Dark Blue */
-    color: #ffffff;
-  }
-  .bg-3 { 
-    background-color: #ffffff; /* White */
-    color: #555555;
-  }
-  .bg-4 { 
-    background-color: #2f2f2f; /* Black Gray */
-    color: #fff;
-  }
-  .navbar {
-    padding-top: 15px;
-    padding-bottom: 15px;
-    border: 0;
-    border-radius: 0;
-    margin-bottom: 0;
-    font-size: 12px;
-    letter-spacing: 5px;
-  }
-  .navbar-nav  li a:hover {
-    color: #1abc9c !important;
-  }
-
-
-.fa {
-  padding: 20px;
-  font-size: 30px;
-  text-align: center;
-  text-decoration: none;
-  margin: 5px 2px;
-}
-.fa:hover {
-  opacity: 0.7;
-}
-.fa-twitter {
-  background: #55ACEE;
-  color: white;
-}
-.fa-google {
-  background: #dd4b39;
-  color: white;
-}
-.fa-linkedin {
-  background: #007bb5;
-  color: white;
-}
-.fa-envelope {
-  background: rgba(255, 255, 255, 0.699);
-  color: rgba(206, 8, 8, 0.671);
-}
-.bg-4 { 
-  background-color: #2f2f2f;
-}
-.container-fluid {
-  padding-top: 70px;
-  padding-bottom: 70px;
-  /* padding-left: 40%; */
-}
-  </style>
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="Varsha Thirumakil is a software engineer building thoughtful experiences for the web, and staying curious about everything beyond it.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Varsha Thirumakil — software engineer, curious human">
+  <meta property="og:description" content="A little corner of the internet for my work, interests, and the things I keep learning.">
+  <meta property="og:url" content="https://varshathirumakil.com/">
+  <title>Varsha Thirumakil — software engineer, curious human</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/iceCastle.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Navbar -->
-<nav class="navbar navbar-default">
-  <div class="container">
-    <div class="navbar-header">
-      <h2 class="navbar-brand">Varsha Thirumakil</h2>
-    </div>
-  </div>
-</nav>
+  <!-- Site navigation -->
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" aria-label="Varsha Thirumakil, back to top">
+      varshaThirumakil
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#journey">The journey</a>
+      <a href="#outside">Beyond work</a>
+      <a href="#connect">Say hello <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-<!-- First Container -->
-<div class="container-fluid bg-4 text-center">
-  <h2 class="margin">"Life is not measured by the number of breaths we take, but by the moments that take our breath away!"</h2>
-  <img src="mypic.jpg" class="img-responsive img-circle margin" style="display:inline" alt="Bird" width="350" height="350">
-  <h2> Software Engineer at Vista | Inquisitive | Healthy-food Connoisseur </h2>
-</div>
+  <main id="main">
+    <!-- Introduction: headline, short bio, links, and personal photo -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          Hello, I’m Varsha
+        </p>
+        <h1 id="hero-title">
+          I build for the web.<br>
+          <em>I stay inquisitive</em> about the world.
+        </h1>
+        <p class="hero-intro">
+            I’m a software engineer with a background in e-commerce. 
+        </p>
+        <br/>
+        <p>
+          I’m drawn to problems that require thinking beyond code — understanding user needs, exploring possibilities, and figuring out what’s worth building.
+        </p>
+        <div class="hero-links">
 
-<!-- Second Container (Grid) -->
-<div class="container-fluid bg-3 text-center">    
-  <h3 class="margin">A little bit about me</h3><br>
-  <div class="row">
-    <div class="col-sm-3"> 
-      <p>I moved to the United States 
-        from India to pursue my Master's degree in 
-        Computer Science at the <a href="#"><b>University of New Hampshire, Durham</b></a>.
-        <br /> 
-        <br />
-        After graduating from UNH, I worked as a Software Engineer 
-        at <a href="https://www.cashstar.com/"><b>CashStar</b></a> 
-        in Portland, Maine.
-        <br />
-        <br />
-        Currently I work as a Software 
-        Engineer at <a href="https://careers.vista.com/life-at-vista/">
-        <b>Vista</b></a>, a Cimpress company in Boston, Massachusetts</p>
-    </div>
-    <div class="col-sm-3">
-      <p>I like to write sporadically about food, tech and more,
-      <a href="https://medium.com/rain-coffee-and-contemplation" style="display: inline-block">
-         follow me on Medium.
-     </a>
-     </p>
-    </div>
-    <div class="col-sm-3"> 
-      <p> I enjoy travelling, hiking, netflix, playing pictionary and photography.
-        I also love exploring local coffee shops and restaurants, <a href="https://www.instagram.com/espresso_croissant/" style="display: inline-block">
-        follow me on Instagram.
-      </a>
-      </p>
-    </div>
-    <div class="col-sm-3"> 
-      <p>My favorite books/audiobooks, take a look at 
-      <a href="https://www.goodreads.com/review/list/86330533-varsha-thirumakil?shelf=read" style="display: inline-block">
-        my goodreads list
-      </a>
-    </p>
-    </div>
-  </div>
-</div>
+          <a class="text-link" href="https://www.linkedin.com/in/varshathirumakil" target="_blank" rel="noopener noreferrer">
+            Find me on LinkedIn <span aria-hidden="true">↗</span>
+          </a>
 
-<footer class="container-fluid bg-4 text-center">
-  <h3>Contact Info:</h3>
-    <a href="https://twitter.com/var_sha612" class="fa fa-twitter"></a>
-    <a href="https://www.linkedin.com/in/varshathirumakil" class="fa fa-linkedin"></a>
-    <a href="mailto:varsht612@gmail.com" class="fa fa-envelope"></a>
-</footer>
+          <a class="text-link quiet" href="assets/Varsha-Thirumakil-Resume.pdf">
+            View my résumé <span aria-hidden="true">↗</span>
+          </a>
+
+          <a class="text-link quiet" href="https://medium.com/rain-coffee-and-contemplation">
+            Tech Writing <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="assets/nh.JPG" width="1416" height="1111" alt="Varsha looking up at a wall of pale blue ice">
+        <figcaption>
+          <span>Flume Gorge, New Hampshire</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="section-rule wrap" aria-hidden="true"><span>↓</span></div>
+
+    <!-- Professional journey: the three stories and current interests -->
+    <section class="journey section-pad" id="journey" aria-labelledby="journey-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">01 / The work</p>
+          <h2 id="journey-title">
+            A path shaped by<br>
+            <em>making and learning.</em>
+          </h2>
+        </div>
+
+        <div class="journey-grid">
+          <p class="section-aside">
+            From India to New England
+          </p>
+
+          <div class="journey-stories">
+            <!-- Vista -->
+            <article class="story">
+              <div class="story-meta">
+                <span>2019 — today</span>
+                <span>Vista · Boston</span>
+              </div>
+              <h3>Building the details that make commerce feel easier.</h3>
+              <p>
+                At Vista, I work across ordering, search, web platform and infrastructure using React, Redux, Typescript, Node.js, AWS
+              </p>
+            </article>
+
+            <!-- CashStar / Blackhawk Network -->
+            <article class="story">
+              <div class="story-meta">
+                <span>2016 — 2019</span>
+                <span>CashStar / Blackhawk Network · Maine</span>
+              </div>
+              <h3>Finding my footing across the stack.</h3>
+              <p>
+                At CashStar, I built customer facing and internal tools for gift card commerce with
+                React, Redux, Django, Python and SQL. 
+              </p>
+              <p>One of the more memorable parts of the job was talking directly to customers during product support rotations — sometimes even on Christmas or Thanksgiving,  
+                helping someone whose gift card order was stuck. It gave me a perspective on building software that you don't always get from behind a screen. </p>
+              <p>
+                I found another kind of learning in Portland, Maine: founding and leading a Google Developers
+                Group chapter and Django Girls, where I brought people together for workshops, study jams, and talks.
+              </p>
+            </article>
+
+            <!-- Education, IDEXX, and Google Developers Group -->
+            <article class="story">
+              <div class="story-meta">
+                <span>Before that</span>
+                <span>India → New Hampshire</span>
+              </div>
+              <h3>A foundation in computer science, and community.</h3>
+              <p>
+                I studied computer science at Anna University(AIHT) in Chennai, India, then moved to the US for my
+                master’s at the University of New Hampshire. </p>
+              <p>
+                UNH was also where my professional journey began — working as a grading assistant, building a web scraper for a marketing professor, and getting my first taste of industry experience as a software engineering intern at IDEXX Laboratories.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <p class="current-note">
+          <span class="note-spark" aria-hidden="true">✳</span>
+            I’ve been incorporating agentic development into my everyday engineering work, exploring where it adds value across the stack and where human judgment still matters most.
+        </p>
+      </div>
+    </section>
+
+    <!-- Beyond work: interests, writing, and the name fun fact -->
+    <section class="outside section-pad" id="outside" aria-labelledby="outside-title">
+      <div class="wrap outside-grid">
+        <div class="outside-heading">
+          <p class="eyebrow">02 / Beyond the screen</p>
+          <h2 id="outside-title">
+            There’s always<br>
+            <em>more to notice.</em>
+          </h2>
+          <p class="outside-intro">
+            Work is part of my story. So are the places, small rituals, and ideas that pull me away
+            from a screen.
+          </p>
+
+          <!-- Name fun fact -->
+          <aside class="fun-fact" aria-labelledby="fun-fact-title">
+            <p class="fun-fact-label">A little fun fact</p>
+            <h3 id="fun-fact-title">My name means <em>rain.</em></h3>
+            <p>
+              Did you know my name "Varsha" means rain in Hindi.
+            </p>
+          </aside>
+        </div>
+
+        <div class="discoveries" aria-label="A few things I enjoy">
+          <!-- Discovery 1: travel and photography -->
+          <article class="discovery">
+            <span class="discovery-number">01</span>
+            <div>
+              <h3>Exploring new places</h3>
+              <p>
+                I love traveling, discovering new places, and experiencing different cultures.
+              </p>
+            </div>
+          </article>
+
+          <!-- Discovery 2: food and coffee -->
+          <article class="discovery">
+            <span class="discovery-number">02</span>
+            <div>
+              <h3>Cooking and Eating</h3>
+              <p>
+                I love cooking, trying out restaurants and cafe.
+              </p>
+              <a href="https://www.instagram.com/espresso_croissant/" target="_blank" rel="noopener noreferrer">
+                Coffee and food notes <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Discovery 3: reading and writing -->
+          <article class="discovery">
+            <span class="discovery-number">03</span>
+            <div>
+              <h3>People and their stories</h3>
+              <p>
+              Some of my favorite ways to learn are through conversations
+              and listening to other people's experiences. I love interviews,
+              talk shows, memoirs, and autobiographies for the different
+              perspectives they offer.
+              </p>
+              <div class="inline-links">
+                <a href="https://www.goodreads.com/review/list/86330533-varsha-thirumakil?shelf=read" target="_blank" rel="noopener noreferrer">
+                  Reading or Listening shelf <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact and links elsewhere on the internet -->
+    <section class="connect section-pad" id="connect" aria-labelledby="connect-title">
+      <div class="wrap connect-grid">
+        <div>
+          <p class="eyebrow">03 / Elsewhere & in touch</p>
+          <h2 id="connect-title">
+            Good conversations<br>
+            <em>start somewhere.</em>
+          </h2>
+          <p>
+            If something here sparked a thought, I’d love to hear it. A note about engineering,
+            a book, or a great coffee spot is always welcome.
+          </p>
+          <a class="email-link" href="mailto:varsht612@gmail.com">
+            Say hello by email <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- External profiles and résumé -->
+        <div class="elsewhere">
+          <h3>Find me elsewhere</h3>
+          <a href="https://www.linkedin.com/in/varshathirumakil" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span><span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://twitter.com/var_sha612" target="_blank" rel="noopener noreferrer">
+            <span>Twitter / X</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer and back-to-top link -->
+  <footer class="site-footer wrap">
+    <span>varshaThirumakil</span>
+    <span>Made with curiosity and AI :)</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>
